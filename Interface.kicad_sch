@@ -2644,7 +2644,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "042740f3-a052-45c3-b194-cd94fa689208")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR064"
 			(at 104.14 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2704,7 +2704,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR0129")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -2722,7 +2722,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "04292c57-9167-40cf-b9f4-7083bb0aeda3")
-		(property "Reference" "C62"
+		(property "Reference" "C21"
 			(at 147.32 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2784,7 +2784,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "C62")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -2802,7 +2802,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06b23796-b8ee-48e9-865e-b24aacd756d7")
-		(property "Reference" "R50"
+		(property "Reference" "R24"
 			(at 138.43 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2866,7 +2866,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "R50")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -2884,7 +2884,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0f928b4d-6041-45fb-9ea1-e6e47d918f28")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR061"
 			(at 22.86 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2944,7 +2944,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR0125")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -2962,7 +2962,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11209b85-82cf-4be5-95d2-c464b7beab61")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 183.515 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3024,7 +3024,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -3042,7 +3042,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "156a1553-de9a-4438-aa74-7ea367bebd6e")
-		(property "Reference" "U9"
+		(property "Reference" "U2"
 			(at 115.57 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3110,7 +3110,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "U9")
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -3128,7 +3128,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "190717ba-433d-4d94-bd2a-c25037056bd2")
-		(property "Reference" "#FLG08"
+		(property "Reference" "#FLG01"
 			(at 190.5 79.375 0)
 			(hide yes)
 			(show_name no)
@@ -3188,7 +3188,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#FLG08")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -3206,7 +3206,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "228486ae-f8a2-48f1-95c7-60329738e364")
-		(property "Reference" "U7"
+		(property "Reference" "U3"
 			(at 69.85 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3288,7 +3288,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "U7")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -3306,7 +3306,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f96ce97-8d80-48d5-9fdd-a630b9d81af7")
-		(property "Reference" "TP30"
+		(property "Reference" "TP25"
 			(at 210.82 103.6319 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3367,7 +3367,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "TP30")
+					(reference "TP25")
 					(unit 1)
 				)
 			)
@@ -3385,7 +3385,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fa14e18-9b40-42d3-b4ae-9c46c8dc8c7f")
-		(property "Reference" "TP31"
+		(property "Reference" "TP26"
 			(at 224.79 103.6319 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3446,7 +3446,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "TP31")
+					(reference "TP26")
 					(unit 1)
 				)
 			)
@@ -3464,7 +3464,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31cbf17a-1b71-4f7b-b1aa-6974b40eadb7")
-		(property "Reference" "CR3"
+		(property "Reference" "CR1"
 			(at 107.95 74.9299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3530,7 +3530,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "CR3")
+					(reference "CR1")
 					(unit 1)
 				)
 			)
@@ -3548,7 +3548,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32054378-6f55-4c0e-8430-5ac70545798c")
-		(property "Reference" "C38"
+		(property "Reference" "C22"
 			(at 26.67 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3612,7 +3612,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "C38")
+					(reference "C22")
 					(unit 1)
 				)
 			)
@@ -3630,7 +3630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e3c9dc5-445f-4b2b-b668-939fe35c3219")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR055"
 			(at 104.14 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3691,7 +3691,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR0128")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -3708,7 +3708,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5061af75-7627-4a9c-9257-97b9ee63ca0a")
-		(property "Reference" "C50"
+		(property "Reference" "C20"
 			(at 46.228 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3772,7 +3772,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "C50")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -3790,7 +3790,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9248cfdb-e7af-4c49-b831-da2abc32a4b1")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR057"
 			(at 191.77 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3850,7 +3850,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR095")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -3868,7 +3868,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "9e74a335-ceb5-44d8-bc9a-e690e4310625")
-		(property "Reference" "C52"
+		(property "Reference" "C19"
 			(at 139.7 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3932,7 +3932,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "C52")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -3950,7 +3950,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0a75124-9166-4e74-8c6d-cd25686bc2a5")
-		(property "Reference" "#PWR0177"
+		(property "Reference" "#PWR060"
 			(at 160.02 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4011,7 +4011,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR0177")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -4029,7 +4029,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1ed13a8-4e00-49b3-a423-457038b48c3b")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR058"
 			(at 217.17 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -4089,7 +4089,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR072")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -4107,7 +4107,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a234aa86-0bfc-43ba-8829-b643210d0cf7")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR062"
 			(at 99.06 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4167,7 +4167,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR0127")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -4185,7 +4185,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a9e0e102-34a9-4add-b5af-17a994e4c24d")
-		(property "Reference" "CR4"
+		(property "Reference" "CR2"
 			(at 107.95 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4251,7 +4251,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "CR4")
+					(reference "CR2")
 					(unit 1)
 				)
 			)
@@ -4269,7 +4269,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1c7871e-5049-46aa-a26f-8a082949aeb5")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 208.915 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4331,7 +4331,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "J3")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -4349,7 +4349,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b64b916b-4474-4083-8e93-c81bbce6cc63")
-		(property "Reference" "#PWR0176"
+		(property "Reference" "#PWR063"
 			(at 135.89 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4409,7 +4409,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR0176")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -4427,7 +4427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b687e58d-f66c-46bc-b788-2ad102e82da4")
-		(property "Reference" "#FLG09"
+		(property "Reference" "#FLG02"
 			(at 215.9 79.375 0)
 			(hide yes)
 			(show_name no)
@@ -4487,7 +4487,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#FLG09")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -4505,7 +4505,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bad153b2-e32a-47a3-aea1-b4d83b4cac17")
-		(property "Reference" "#PWR0150"
+		(property "Reference" "#PWR056"
 			(at 135.89 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4565,7 +4565,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR0150")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -4583,7 +4583,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c1cdc36e-2a7b-4bfc-9209-4d05d8b3e97b")
-		(property "Reference" "C61"
+		(property "Reference" "C23"
 			(at 139.7 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4647,7 +4647,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "C61")
+					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -4665,7 +4665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d90d33bf-3f0f-4a1d-92e2-405900449ea5")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR059"
 			(at 43.18 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4725,7 +4725,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "#PWR0126")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -4743,7 +4743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e9d5233f-6ae9-41b6-8637-52a1945512ad")
-		(property "Reference" "R47"
+		(property "Reference" "R23"
 			(at 138.43 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4807,7 +4807,7 @@
 		(instances
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/08cc59a0-c768-4034-bf28-7cf786972499"
-					(reference "R47")
+					(reference "R23")
 					(unit 1)
 				)
 			)

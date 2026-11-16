@@ -6,6 +6,9 @@
 *.bak
 *.tmp
 *~
+Inverter1.kicad_pcb
+Inverter1.kicad_pcb
+
 
 # Automatic backups
 Inverter-backups/

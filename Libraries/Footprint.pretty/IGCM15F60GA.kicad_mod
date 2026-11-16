@@ -43,9 +43,9 @@
   (pad 22 thru_hole circle (at 7.095 -12.8) (size 1.79 1.79) (drill 1.19) (layers *.Cu *.Mask))
   (pad 23 thru_hole circle (at 11.825 -12.8) (size 1.79 1.79) (drill 1.19) (layers *.Cu *.Mask))
   (pad 24 thru_hole circle (at 16.555 -12.8) (size 1.79 1.79) (drill 1.19) (layers *.Cu *.Mask))
-  (model IGCM15F60GA.stp
-    (at (xyz 0 0.0039370079326817 0.1342519718831))
+  (model "${KIPRJMOD}/Libraries/3D/IGCM15F60GA.step"
+    (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
-    (rotate (xyz -90 0 -180))
+    (rotate (xyz 0 0 0))
   )
 )
