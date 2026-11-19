@@ -27,4 +27,5 @@
 	(lib (name "SMBJ30CA") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbol/SMBJ30CA.kicad_sym") (options "") (descr ""))
 	(lib (name "TCAN1042HGVDRQ1") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbol/TCAN1042HGVDRQ1.kicad_sym") (options "") (descr ""))
 	(lib (name "XL-5050RGBC-WS2812B") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbol/XL-5050RGBC-WS2812B.kicad_sym") (options "") (descr ""))
+	(lib (name "2220Y6300105KXTWS2") (type "KiCad") (uri "${KIPRJMOD}/Libraries/Symbol/2220Y6300105KXTWS2.kicad_sym") (options "") (descr ""))
 )

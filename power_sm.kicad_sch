@@ -3603,19 +3603,6 @@
 		)
 		(uuid "ff52d309-74a0-41f0-a4d2-e7282aff8039")
 	)
-	(text "Data-Sheet\n"
-		(exclude_from_sim no)
-		(at 79.756 47.752 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(href "https://www.ti.com/lit/ds/symlink/tpsm33610-q1.pdf")
-		)
-		(uuid "00ebe7a5-9ee2-434a-acbf-676402f65013")
-	)
 	(text "For peripheral devices"
 		(exclude_from_sim no)
 		(at 79.248 73.66 0)
@@ -3625,19 +3612,6 @@
 			)
 		)
 		(uuid "011b958f-022e-4dcb-99c6-b9017fa20170")
-	)
-	(text "Data-Sheet"
-		(exclude_from_sim no)
-		(at 225.044 113.284 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(href "https://www.minmaxpower.com/storage/media/Product-MINMAX/MCWI05/Document/MCWI05_Datasheet.pdf")
-		)
-		(uuid "04689f2c-a05e-4411-b086-3f860bcd4fb5")
 	)
 	(text "TPS78533QKVURQ1"
 		(exclude_from_sim no)
@@ -3758,19 +3732,6 @@
 			)
 		)
 		(uuid "9d61f28b-54ba-4cc1-83b5-fdb60892c39c")
-	)
-	(text "Data-Sheet"
-		(exclude_from_sim no)
-		(at 216.408 158.496 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(href "https://www.minmaxpower.com/storage/media/Product-MINMAX/MCWI05/Document/MCWI05_Datasheet.pdf")
-		)
-		(uuid "b7944fd8-b220-4e28-9cc9-7d36a2802b93")
 	)
 	(text "CIPOS CBOOT"
 		(exclude_from_sim no)
@@ -4422,16 +4383,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 85.09) (xy 143.51 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "596f50b0-05e5-42b3-bcd8-3cbf0ee00128")
-	)
-	(wire
-		(pts
 			(xy 142.24 129.54) (xy 142.24 130.81)
 		)
 		(stroke
@@ -4559,16 +4510,6 @@
 			(type default)
 		)
 		(uuid "6b76c6e1-5488-4edf-ba7c-e720e7e9f30e")
-	)
-	(wire
-		(pts
-			(xy 143.51 106.68) (xy 143.51 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e84e5db-c1f8-4eee-8b95-6e2e5d94b838")
 	)
 	(wire
 		(pts
@@ -5342,16 +5283,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 95.25) (xy 143.51 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee472614-a938-45ac-b744-4e204e220a92")
-	)
-	(wire
-		(pts
 			(xy 189.23 39.37) (xy 193.04 39.37)
 		)
 		(stroke
@@ -5490,16 +5421,6 @@
 		)
 		(uuid "ffb6e796-954b-4e31-8bc3-a2c65f8acf0c")
 	)
-	(label "5VOUT"
-		(at 107.95 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "50943c26-fe1c-47e1-a2a6-98caba950769")
-	)
 	(label "PGOOD"
 		(at 49.53 26.67 180)
 		(effects
@@ -5519,16 +5440,6 @@
 			(justify right bottom)
 		)
 		(uuid "d570d590-109f-4092-885d-b6a659177b1e")
-	)
-	(label "5VOUT"
-		(at 50.8 40.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dc6a9d92-6999-4f25-8dd7-4e6fbc7602a7")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6087,99 +5998,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 143.51 91.44 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1220bd63-6bac-4590-a550-35c343b38d56")
-		(property "Reference" "D10"
-			(at 147.32 91.7574 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 147.32 94.2974 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Footprint:LED_1206"
-			(at 143.51 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 143.51 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 143.51 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2d3f5eec-08df-4b46-8ea0-d3aa130dddc3")
-		)
-		(pin "1"
-			(uuid "0674c2ac-2f44-4be4-93f1-06a515ed5169")
-		)
-		(instances
-			(project "Inverter"
-				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
-					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+12V")
 		(at 185.42 86.36 0)
 		(unit 1)
@@ -6487,88 +6305,6 @@
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
 					(reference "#PWR076")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 143.51 102.87 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2a14ca36-1df2-434e-b42b-6600e1f98910")
-		(property "Reference" "R28"
-			(at 146.05 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2.2k"
-			(at 146.05 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 141.732 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 143.51 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5d5bab35-50ca-4e9f-8235-bba06c005d63")
-		)
-		(pin "1"
-			(uuid "0ddedea0-334e-4cc1-a77d-f84865d0428b")
-		)
-		(instances
-			(project "Inverter"
-				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
-					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -7445,7 +7181,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.minmaxpower.com/storage/media/Product-MINMAX/MCWI05/Document/MCWI05_Datasheet.pdf"
 			(at 215.9 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7872,84 +7608,6 @@
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
 					(reference "#PWR0105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 143.51 109.22 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4ad010ce-0971-46a6-9f2b-ecd39076b061")
-		(property "Reference" "#PWR093"
-			(at 143.51 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 143.51 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 143.51 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b30b4289-b0a4-4e69-8135-f667a9ccb227")
-		)
-		(instances
-			(project "Inverter"
-				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
-					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -9786,84 +9444,6 @@
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
 					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+1V2")
-		(at 143.51 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7aa87d2a-e6c1-4dac-9e48-419943b82ba3")
-		(property "Reference" "#PWR084"
-			(at 143.51 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+1V2"
-			(at 143.51 80.01 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+1V2\""
-			(at 143.51 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e544c62-877b-4b9d-8ad4-d6fc99f082a9")
-		)
-		(instances
-			(project "Inverter"
-				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
-					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -12237,6 +11817,85 @@
 			(project "Inverter"
 				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
 					(reference "J8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 107.95 31.75 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf46ccd6-07f1-4359-87a9-9d1c735fffca")
+		(property "Reference" "#PWR0132"
+			(at 104.14 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 111.76 31.7499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 107.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 107.95 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "151d9ce9-10d5-4b0a-aa8d-51305ac337e6")
+		)
+		(instances
+			(project "Inverter"
+				(path "/557dbdfe-f200-4573-9e2e-e58e9c4cef92/e218598a-e81e-44bd-b7ae-3b54f46c5d4a"
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
