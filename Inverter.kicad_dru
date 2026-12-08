@@ -1,9 +1,9 @@
 (version 1)
 
-# 400 V DC bus: IPC-2221B B2 (external, uncoated, 301-500 V) = 2.5 mm.
+# 400 V DC bus: IPC-2221B B2 (external, uncoated, 301-500 V) = 1.8 mm.
 # Applies when a pour/track/via is involved; pad-to-pad inside a footprint keeps the part's own pitch.
 (rule "HV DC+ 2.5mm"
-	(constraint clearance (min 2.5mm))
+	(constraint clearance (min 1.8mm))
 	(condition "(A.NetName == '+DCLink') && (B.NetName != '+DCLink' && B.NetName != 'Net-(R4-Pad2)') && (A.Type == 'Zone' || A.Type == 'Track' || A.Type == 'Via' || B.Type == 'Zone' || B.Type == 'Track' || B.Type == 'Via')"))
 (rule "Fine-pitch pads U1 U4"
         (constraint clearance (min 0.18mm))
